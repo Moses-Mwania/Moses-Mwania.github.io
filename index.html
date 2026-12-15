@@ -3,325 +3,193 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Moses Mwania · Geospatial Data Analyst · Earth Observation | ePortfolio</title>
-<meta name="description" content="ePortfolio of Moses Mwania: Geospatial Data Analyst and Erasmus Mundus scholar in the Copernicus Master in Digital Earth. Earth observation, SAR, humanitarian GIS.">
-<meta property="og:title" content="Moses Mwania · Geospatial Data Analyst · Earth Observation">
-<meta property="og:description" content="Earth observation, SAR and humanitarian GIS. Copernicus Master in Digital Earth ePortfolio.">
+<title>Moses Mwania | Geospatial Data Analyst · ePortfolio</title>
+<meta name="description" content="ePortfolio of Moses Mwania, Geospatial Data Analyst and Erasmus Mundus Scholar in the Copernicus Master in Digital Earth.">
+<meta property="og:title" content="Moses Mwania | Geospatial Data Analyst">
+<meta property="og:description" content="Geospatial Data Analyst · Erasmus Mundus Scholar, Copernicus Master in Digital Earth">
 <meta property="og:image" content="https://moses-mwania.github.io/assets/img/profile.jpg">
-<meta property="og:url" content="https://moses-mwania.github.io/">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='46' fill='%230b6e8a'/><text x='50' y='63' font-size='38' text-anchor='middle' font-family='Arial' font-weight='700' fill='white'>MM</text></svg>">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='18' fill='%23173a5e'/><text x='50' y='64' font-size='40' text-anchor='middle' font-family='Arial' font-weight='700' fill='white'>MM</text></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Carlito:wght@400;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css">
 <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
-<div id="progress"></div>
 
-<header class="nav">
-  <div class="wrap">
-    <a class="brand" href="#top"><span class="dot">MM</span>Moses Mwania</a>
-    <button class="menu-btn" aria-label="Menu">Menu</button>
-    <ul id="menu">
-      <li><a href="#about">About</a></li>
-      <li><a href="#semester">Semester 1</a></li>
-      <li><a href="#syria-explorer">Live map</a></li>
-      <li><a href="#projects">Projects</a></li>
-      <li><a href="#experience">Experience</a></li>
-      <li><a href="#footprint">Footprint</a></li>
-      <li><a href="#contact">Contact</a></li>
-    </ul>
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="#home">Moses Mwania</a>
+    <button class="menu-btn" aria-label="Menu">☰</button>
+    <nav id="menu">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#education">Education</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#certificates">Certificates</a>
+      <a href="#contact">Contact</a>
+    </nav>
   </div>
 </header>
 
 <main>
-<!-- ================= HERO ================= -->
-<section class="hero" id="top">
-  <canvas id="heroCanvas" aria-hidden="true"></canvas>
-  <div class="wrap">
-    <div>
-      <span class="eyebrow"><span class="pulse"></span>Copernicus Master in Digital Earth · Salzburg</span>
-      <h1>Hi, I'm <span class="grad">Moses Mwania</span></h1>
-      <div class="typed"><span id="typed"></span><span class="caret"></span></div>
-      <p class="lead">I turn satellite, radar and field data into maps and tools that help people decide: from crisis maps for the United Nations to enterprise GIS for a national power utility. Now an Erasmus Mundus scholar specialising in Earth observation.</p>
+
+<!-- ===== HOME ===== -->
+<section class="page" id="home">
+  <div class="wrap hero">
+    <div class="hero-text">
+      <h1>Moses Mwania</h1>
+      <p class="tagline">I am a Geospatial Data Analyst and an Erasmus Mundus Scholar in the
+        <a href="https://master-cde.eu/" target="_blank" rel="noopener">Copernicus Master in Digital Earth</a>.</p>
       <div class="cta">
-        <a class="btn primary" href="#projects">See my projects</a>
-        <a class="btn ghost" href="files/Moses_Mwania_CV.pdf" target="_blank" rel="noopener">Download CV</a>
-        <a class="btn ghost" href="#contact">Contact me</a>
-      </div>
-      <div class="stats reveal">
-        <div class="stat"><b data-count="5">0</b><span>countries worked in or for</span></div>
-        <div class="stat"><b data-count="12">0</b><span>semester 1 projects</span></div>
-        <div class="stat"><b data-count="8">0</b><span>professional roles</span></div>
-        <div class="stat"><b data-count="45">0</b><span>years of climate data explored</span></div>
+        <a class="btn primary" href="#projects">View projects</a>
+        <a class="btn" href="files/Moses_Mwania_CV.pdf" target="_blank" rel="noopener">Download CV</a>
+        <a class="btn" href="#contact">Contact</a>
       </div>
     </div>
-    <aside class="profile-card">
-      <img class="photo" src="assets/img/profile.jpg" alt="Portrait of Moses Mwania">
-      <span class="badge">🇰🇪 Kenya → 🇦🇹 Austria → 🇨🇿 Czechia</span>
-      <dl>
-        <dt>Now</dt><dd>Erasmus Mundus scholar, Copernicus Master in Digital Earth</dd>
-        <dt>Track</dt><dd>Geoinformatics &amp; Earth Observation → Geovisualisation &amp; Geocommunication</dd>
-        <dt>Focus</dt><dd>SAR &amp; optical remote sensing, humanitarian GIS, web GIS</dd>
-        <dt>Open to</dt><dd>Internships, collaborations and EO / GIS roles</dd>
-      </dl>
-    </aside>
+    <img class="hero-photo" src="assets/img/profile.jpg" alt="Moses Mwania">
   </div>
 </section>
 
-<!-- ================= ABOUT ================= -->
-<section id="about">
-  <div class="wrap about-grid">
-    <div class="reveal">
-      <div class="kicker">About me</div>
-      <h2 style="font-size:clamp(30px,3.6vw,42px);margin:8px 0 18px">From mapping my campus to mapping crises</h2>
-      <p>I'm a geospatial professional from Kenya. My interest started at the Technical University of Kenya, where I mapped the whole university, joined the YouthMappers chapter and served as an official of the Geospatial Sciences Students Association. I also organised a class visit to Esri Eastern Africa, where I later interned.</p>
-      <p>Since then I've worked on <b>crisis mapping at the United Nations Operations and Crisis Centre</b> in New York (for DPPA, DPO, EOSG and the Security Council), built <b>enterprise GIS for Ethiopian Electric Power</b> with Esri Eastern Africa, analysed data in Mogadishu, and processed drone surveys in Nairobi.</p>
-      <p>Today I'm a fully funded <b>Erasmus Mundus scholar in the Copernicus Master in Digital Earth</b>: one year of Geoinformatics &amp; Earth Observation at Paris Lodron University Salzburg, then Geovisualisation &amp; Geocommunication at Palacký University Olomouc. This ePortfolio documents what I build and learn along the way.</p>
-      <div class="quote">My goal: use Earth observation, especially radar, to give humanitarian and development decision-makers faster, clearer answers.</div>
-    </div>
-    <div class="reveal">
-      <div class="kicker" style="margin-bottom:16px">My journey</div>
-      <div class="journey">
-        <div class="step"><b>2020–2024 · BTech Geoinformation Technology</b><span>Technical University of Kenya. Second Class Honours (Upper). Thesis on fall armyworm risk mapping.</span></div>
-        <div class="step"><b>2022–2023 · Student leadership</b><span>GSSA treasurer, YouthMappers, Kenya Space Expo, speaker at YouthMappers Extended Summit (Uganda).</span></div>
-        <div class="step"><b>2023 · Esri Eastern Africa</b><span>GIS internship: drone 3D mapping for mine stockpiles.</span></div>
-        <div class="step"><b>2024–2025 · United Nations, New York</b><span>GIS intern at UNOCC: crisis maps and EO analysis.</span></div>
-        <div class="step"><b>2025–2026 · Consulting</b><span>Esri (Ethiopia), Highland Surveyors (Kenya), Nova Technologies (Somalia).</span></div>
-        <div class="step now"><b>2026–2028 · Copernicus Master in Digital Earth</b><span>Salzburg 🇦🇹 → Olomouc 🇨🇿 · Erasmus Mundus scholarship.</span></div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ================= SEMESTER 1 ================= -->
-<section id="semester" class="alt">
+<!-- ===== ABOUT ===== -->
+<section class="page" id="about">
   <div class="wrap">
-    <div class="head reveal">
-      <div class="kicker">Semester 1 · Winter 2026 · Salzburg</div>
-      <h2>What I studied this semester</h2>
-      <p>The first semester of the Copernicus Master in Digital Earth at Paris Lodron University Salzburg (Z_GIS), organised in modules. Click a project tag to open the work I produced.</p>
-    </div>
-    <div class="modules">
-      <div class="module reveal">
-        <div class="code">B1 · 6 ECTS</div><h3>Orientation Project</h3>
-        <ul><li>Copernicus in Digital Earth <em>1</em></li><li>Career Development &amp; ePortfolio <em>1</em></li><li>Spatial Thinking &amp; Modelling <em>2</em></li></ul>
-        <div class="links"><span class="pill" data-filter="all">This ePortfolio</span></div>
-      </div>
-      <div class="module reveal">
-        <div class="code">B2 · 6 ECTS</div><h3>Space-Time Models &amp; Representations</h3>
-        <ul><li>Design of Geospatial Data Models &amp; Services <em>3</em></li><li>Systems Thinking in Spatial Representations <em>3</em></li></ul>
-        <div class="links"><span class="muted" style="font-size:13px">System dynamics, cellular automata, the Beer Game</span></div>
-      </div>
-      <div class="module reveal">
-        <div class="code">B3 · 12 ECTS</div><h3>Digital Earth Observation &amp; Technologies</h3>
-        <ul><li>Advanced Remote Sensing <em>6</em></li><li>Digital Earth: Big Earth Data Concepts <em>3</em></li></ul>
-        <div class="links"><span class="pill" data-open="beledweyne">SAR flood mapping</span><span class="pill" data-open="segmentation">Segmentation</span><span class="pill" data-open="kendu">Barren Soil Index</span></div>
-      </div>
-      <div class="module reveal">
-        <div class="code">B4 · 6 ECTS</div><h3>Spatial Image Analysis</h3>
-        <ul><li>Object-Based Image Analysis (eCognition) <em>6</em></li></ul>
-        <div class="links"><span class="pill" data-open="segmentation">MRS vs Mean Shift</span></div>
-      </div>
-      <div class="module reveal">
-        <div class="code">B5 · 12 ECTS</div><h3>Integrated Applications</h3>
-        <ul><li>Practice Software Development (GIS) <em>3</em></li></ul>
-        <div class="links"><span class="pill" data-open="python">Python + live calculator</span></div>
-      </div>
-      <div class="module reveal">
-        <div class="code">Electives</div><h3>GeoHumanitarian Action &amp; more</h3>
-        <ul><li>GeoHumanitarian Action <em>4</em></li><li>Theory &amp; Concepts of GIScience <em>3</em></li><li>Open GIS Standards <em>3</em></li><li>German <em>2</em></li></ul>
-        <div class="links"><span class="pill" data-open="syria">Syria climate</span><span class="pill" data-open="brazil">Brazil floods</span><span class="pill" data-open="sandona">Health access</span><span class="pill" data-open="westbank">West Bank</span><span class="pill" data-open="piura">Piura</span><span class="pill" data-open="aibuildings">GeoAI</span><span class="pill" data-open="infoneeds">Info needs</span><span class="pill" data-open="malaria">Malaria proposal</span></div>
-      </div>
-    </div>
-    <p class="note">Short Intensive Programmes (SIP) and the Master's thesis will be added here as the programme continues.</p>
-  </div>
-</section>
-
-<!-- ================= SYRIA EXPLORER ================= -->
-<section id="syria-explorer">
-  <div class="wrap">
-    <div class="head reveal">
-      <div class="kicker">Interactive · GeoHumanitarian Hackathon</div>
-      <h2>Explore 45 years of warming in Syria</h2>
-      <p>My hackathon results, live. Press play to watch temperatures change from 1981 to 2025, switch to the warming view, or click a governorate to see its trend.</p>
-    </div>
-    <div class="explorer">
-      <div class="panel reveal">
-        <div class="ph"><h3>Mean annual temperature by governorate</h3>
-          <div class="seg" id="modeSeg"><button data-m="year" class="on">By year</button><button data-m="warm">Warming</button></div></div>
-        <div id="syriaMap"></div>
-        <div class="legend" id="syriaLegend"></div>
-        <div class="slider-row"><button class="play" id="playBtn" aria-label="Play animation">▶</button>
-          <input type="range" id="yearSlider" min="1981" max="2025" value="2025" aria-label="Year"><span class="yr" id="yearLabel">2025</span></div>
-      </div>
-      <div class="panel reveal">
-        <div class="ph"><h3 id="kName">Syria</h3><button class="btn ghost" id="resetSel" style="display:none;padding:6px 12px;font-size:13px">Show all of Syria</button></div>
-        <div class="kpis">
-          <div class="kpi"><b id="kWarm">–</b><span>2011–25 vs 1981–2010</span></div>
-          <div class="kpi"><b id="kTrend">–</b><span>trend per decade</span></div>
-          <div class="kpi"><b id="kNow">–</b><span>mean 2011–2025</span></div>
-        </div>
-        <div class="chart-box"><canvas id="syriaChart"></canvas></div>
-        <div class="ph" style="border-top:1px solid var(--line)"><h3>Ranked by warming</h3><span class="tabs-note">click to select</span></div>
-        <div id="rankList"></div>
-      </div>
-    </div>
-    <p class="note">Data: ERA5-Land monthly reanalysis (Copernicus C3S / ECMWF), ~9 km, processed in Google Earth Engine; boundaries FAO GAUL. Governorate values are simple area means; national value is the unweighted mean of 14 governorates. 2011 is used as a humanitarian reference point, not a climate breakpoint.</p>
-  </div>
-</section>
-
-<!-- ================= PROJECTS ================= -->
-<section id="projects" class="alt">
-  <div class="wrap">
-    <div class="head reveal">
-      <div class="kicker">Semester 1 coursework</div>
-      <h2>Projects</h2>
-      <p>Each project shows the question, data, method, result and what I learned. Click a card to read more.</p>
-    </div>
-    <div class="filters">
-      <button data-f="all" class="on">All</button>
-      <button data-f="rs">Remote sensing</button>
-      <button data-f="hum">Humanitarian</button>
-      <button data-f="code">Code &amp; data</button>
-    </div>
-    <div class="grid" id="projectGrid"></div>
-
-    <div class="head reveal" style="margin-top:72px">
-      <div class="kicker">Before the master's</div>
-      <h2 style="font-size:30px">Selected professional maps</h2>
-      <p>Situational-awareness maps from the UN Operations and Crisis Centre and other work. Click to enlarge.</p>
-    </div>
-    <div class="strip reveal" id="earlier"></div>
-  </div>
-</section>
-
-<!-- ================= EXPERIENCE ================= -->
-<section id="experience">
-  <div class="wrap">
-    <div class="head reveal">
-      <div class="kicker">Experience</div>
-      <h2>Where I've worked</h2>
-      <p>Humanitarian, energy and survey GIS across East Africa and the UN system. Click a role for details.</p>
-    </div>
-    <div class="timeline">
-      <div class="job reveal"><details open><summary><div><h3>GIS Consultant <span class="org">· Esri Eastern Africa</span></h3><div class="when">Addis Ababa, Ethiopia · Mar–Jul 2026 and Jan–Apr 2025</div></div><span class="chev">⌄</span></summary>
-        <ul><li>Spatial Energy Management System for <b>Ethiopian Electric Power</b>: geodatabases for transmission, distribution, substations and corridors, with domains and relationship classes.</li>
-        <li>Published services to ArcGIS Enterprise; built dashboards and Experience Builder apps for infrastructure monitoring.</li>
-        <li>Set up multi-user editing, QC workflows and a data-governance roadmap; trained EEP staff.</li></ul></details></div>
-      <div class="job reveal"><details><summary><div><h3>GIS Analyst <span class="org">· Nova Technologies</span></h3><div class="when">Mogadishu, Somalia · Jan–Feb 2026</div></div><span class="chev">⌄</span></summary>
-        <ul><li>Processed and georeferenced imagery; managed PostgreSQL/PostGIS and SQL Server databases.</li>
-        <li>Terrain, network and suitability analysis; land use/land cover change detection.</li>
-        <li>Automated workflows in Python, R and ModelBuilder; QA/QC for UAV, GNSS and remote sensing data.</li></ul></details></div>
-      <div class="job reveal"><details><summary><div><h3>GIS Consultant <span class="org">· Highland Surveyors</span></h3><div class="when">Nairobi, Kenya · Jun–Oct 2025</div></div><span class="chev">⌄</span></summary>
-        <ul><li>Processed UAV imagery in Pix4D into orthomosaics, DSMs and DTMs, using ground control points.</li>
-        <li>Digitised buildings, roads and parcels; prepared mutation plans and survey drawings in AutoCAD Civil 3D.</li></ul></details></div>
-      <div class="job reveal"><details><summary><div><h3>GIS Intern <span class="org">· United Nations, Operations and Crisis Centre</span></h3><div class="when">UN Headquarters, New York · Oct 2024–Mar 2025</div></div><span class="chev">⌄</span></summary>
-        <ul><li>Maps, briefings and travel fact packs for DPPA, DPO, EOSG and the Security Council.</li>
-        <li>Crisis maps for Sudan, Gaza, Ukraine, Haiti and the Sahel in ArcGIS Pro and QGIS.</li>
-        <li>Integrated Sentinel-2, Landsat and MODIS for damage, flood, drought and food-security analysis.</li>
-        <li>Coordinated geospatial data sharing with UN peacekeeping missions.</li></ul></details></div>
-      <div class="job reveal"><details><summary><div><h3>GIS Data Operator Trainee <span class="org">· Digireg Kenya</span></h3><div class="when">Nairobi, Kenya · Jul–Aug 2024</div></div><span class="chev">⌄</span></summary>
-        <ul><li>Updated county geodatabases; produced land cover and population-density maps; proximity and suitability analyses.</li></ul></details></div>
-      <div class="job reveal"><details><summary><div><h3>GIS Intern <span class="org">· Esri Eastern Africa</span></h3><div class="when">Nairobi, Kenya · Oct–Dec 2023</div></div><span class="chev">⌄</span></summary>
-        <ul><li>Led a mine stockpile reporting project with drone imagery, LiDAR DEMs and 3D volumetrics (<a href="https://www.youtube.com/live/zRPBhpfC5aU" target="_blank" rel="noopener">presentation ↗</a>).</li>
-        <li>Worked with StoryMaps, Dashboards, Business Analyst, Survey123 and GeoBIM.</li></ul></details></div>
-    </div>
-  </div>
-</section>
-
-<!-- ================= FOOTPRINT MAP ================= -->
-<section id="footprint" class="alt">
-  <div class="wrap">
-    <div class="head reveal">
-      <div class="kicker">Interactive map</div>
-      <h2>My geospatial footprint</h2>
-      <p>Where I've worked, studied and analysed data. Click a point; project points open the full write-up.</p>
-    </div>
-    <div id="worldMap" class="reveal"></div>
-    <div class="map-legend">
-      <label><input type="checkbox" value="work" checked> <i style="background:#0b6e8a"></i>Work</label>
-      <label><input type="checkbox" value="study" checked> <i style="background:#2e9e6b"></i>Study</label>
-      <label><input type="checkbox" value="proj" checked> <i style="background:#e0892b"></i>Project study areas</label>
-    </div>
-  </div>
-</section>
-
-<!-- ================= SKILLS / EDU ================= -->
-<section id="skills">
-  <div class="wrap">
-    <div class="head reveal"><div class="kicker">Skills</div><h2>Tools I work with</h2></div>
-    <div class="skills">
-      <div class="skill-box reveal"><h3>GIS &amp; web GIS</h3><div class="chips"><span>ArcGIS Pro</span><span>ArcGIS Enterprise</span><span>ArcGIS Online</span><span>Experience Builder</span><span>Dashboards</span><span>StoryMaps</span><span>QGIS</span><span>Leaflet</span><span>Survey123</span><span>KoboToolbox</span></div></div>
-      <div class="skill-box reveal"><h3>Earth observation</h3><div class="chips"><span>Sentinel-1 SAR</span><span>ESA SNAP</span><span>Sentinel-2</span><span>Landsat</span><span>MODIS</span><span>Google Earth Engine</span><span>Copernicus Data Space</span><span>eCognition (OBIA)</span><span>ENVI</span><span>Pix4D / Drone2Map</span></div></div>
-      <div class="skill-box reveal"><h3>Code &amp; data</h3><div class="chips"><span>Python</span><span>ArcPy</span><span>marimo / Jupyter</span><span>R</span><span>PostgreSQL / PostGIS</span><span>SQL Server</span><span>ModelBuilder</span><span>Power BI</span><span>Git &amp; GitHub</span></div></div>
-    </div>
-
-    <div class="two" style="margin-top:56px">
-      <div class="reveal">
-        <div class="kicker" style="margin-bottom:14px">Education</div>
-        <div class="edu"><h3>Copernicus Master in Digital Earth (Erasmus Mundus)</h3><div class="when">2026–2028 · Full scholarship, co-funded by the EU</div><p>Paris Lodron University Salzburg: Geoinformatics &amp; Earth Observation · Palacký University Olomouc: Geovisualisation &amp; Geocommunication</p></div>
-        <div class="edu"><h3>BTech Geoinformation Technology</h3><div class="when">Technical University of Kenya · 2020–2024</div><p>Second Class Honours (Upper Division). Thesis: mapping fall armyworm infestation risk in maize, Machakos County (MaxEnt, Sentinel-2, GEE).</p></div>
-        <div class="kicker" style="margin:24px 0 10px">Certificates</div>
-        <ul class="list">
-          <li><b>Building a Space Business</b> <small>· 2026</small></li>
-          <li><b>Esri MOOCs:</b> GIS for Climate Action, Imagery in Action, Spatial Data Science, Cartography, Going Places with Spatial Analysis</li>
-          <li><b>Digital Earth Africa Sandbox</b> · Remotely Piloted Aircraft Technology · FIG Volunteer Community Surveyor Programme</li>
-        </ul>
-      </div>
-      <div class="reveal">
-        <div class="kicker" style="margin-bottom:14px">Volunteering &amp; community</div>
-        <ul class="list">
-          <li><b>FIG Young Surveyors</b>: in-country team member, Volunteer Community Surveyor Program (UN-Habitat / GLTN) <small>· 2023–present</small></li>
-          <li><b>Kenya Red Cross</b>: humanitarian mapper, OSM mapathons (HOT Tasking Manager, JOSM) <small>· 2023</small></li>
-          <li><b>Geospatial Sciences Students Association</b>: treasurer <small>· 2022–2023</small></li>
-          <li><b>IEEE GRSS</b>: student member, involved with the Austria chapter <small>· 2026</small></li>
-        </ul>
-        <div class="kicker" style="margin:24px 0 10px">Talks &amp; events</div>
-        <ul class="list">
-          <li>Selected presenter, <b>3rd UN World Geospatial Information Congress</b> (UN-GGIM) <small>· 2026</small></li>
-          <li>Invited speaker, <b>GIS Day</b>, Technical University of Kenya <small>· Nov 2025</small></li>
-          <li>Presenter, <b>RCMRD International Conference</b> <small>· 2024</small></li>
-          <li>Speaker, <b>YouthMappers Extended Summit</b>, Uganda <small>· 2023</small></li>
-          <li>Plenary address, <b>Kenya Space Expo</b> <small>· 2022</small></li>
-        </ul>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ================= CONTACT ================= -->
-<section id="contact" style="padding-top:20px">
-  <div class="wrap">
-    <div class="contact-box reveal">
+    <h2 class="title">About</h2>
+    <div class="about">
+      <img class="about-photo" src="assets/img/profile.jpg" alt="Moses Mwania">
       <div>
-        <h2>Let's work together</h2>
-        <p>I'm open to internships, research collaborations and roles in Earth observation and humanitarian GIS, especially within the UN system and international organisations.</p>
-      </div>
-      <div class="contact-links">
-        <a href="mailto:mosesmwania001@gmail.com">✉ mosesmwania001@gmail.com</a>
-        <a href="https://www.linkedin.com/in/moses-mwania-b473441b2" target="_blank" rel="noopener">in LinkedIn</a>
-        <a href="https://x.com/Moses__Mwania" target="_blank" rel="noopener">𝕏 @Moses__Mwania</a>
-        <a href="https://github.com/Moses-Mwania" target="_blank" rel="noopener">⌥ GitHub</a>
+        <p class="lead">Geospatial information management professional specialising in GIS, Earth observation, remote sensing, spatial analysis and geovisualisation.</p>
+        <p>I am currently pursuing the Erasmus Mundus <a href="https://master-cde.eu/" target="_blank" rel="noopener">Copernicus Master in Digital Earth</a>, fully funded by the European Union. My work supports humanitarian, energy and development decision-making, including with the United Nations.</p>
+        <div class="facts">
+          <div><span>Based in</span><b>Salzburg, Austria</b></div>
+          <div><span>From</span><b>Kenya</b></div>
+          <div><span>Focus</span><b>Earth observation · SAR · Humanitarian GIS</b></div>
+        </div>
+        <h3 class="sub">Core skills</h3>
+        <div class="chips">
+          <span>ArcGIS Pro</span><span>ArcGIS Enterprise</span><span>ArcGIS Online &amp; Dashboards</span><span>QGIS</span>
+          <span>Earth Observation</span><span>Remote Sensing</span><span>Python / ArcPy</span><span>PostgreSQL / PostGIS</span>
+          <span>Geodatabases</span><span>Web GIS</span><span>Spatial Statistics</span>
+        </div>
       </div>
     </div>
   </div>
 </section>
+
+<!-- ===== EDUCATION ===== -->
+<section class="page" id="education">
+  <div class="wrap">
+    <h2 class="title">Education</h2>
+    <div class="entries" id="eduList"></div>
+  </div>
+</section>
+
+<!-- ===== EXPERIENCE ===== -->
+<section class="page" id="experience">
+  <div class="wrap">
+    <h2 class="title">Experience</h2>
+    <div class="entries" id="expList"></div>
+  </div>
+</section>
+
+<!-- ===== PROJECTS ===== -->
+<section class="page" id="projects">
+  <div class="wrap">
+    <h2 class="title">Projects</h2>
+
+    <div class="tabs" id="projTabs">
+      <button data-t="cde" class="on">CDE academic projects</button>
+      <button data-t="pro">Professional projects</button>
+    </div>
+
+    <div id="cdePane">
+      <div class="sem" id="semTabs">
+        <button data-s="1" class="on">Semester 1</button>
+        <button data-s="2">Semester 2</button>
+        <button data-s="3">Semester 3</button>
+        <button data-s="4">Semester 4</button>
+      </div>
+      <p class="meta" id="semNote">Winter semester 2026/27 · Paris Lodron University Salzburg</p>
+      <div id="cdeGrid"></div>
+    </div>
+
+    <div id="proPane" hidden>
+      <div class="grid" id="proGrid"></div>
+    </div>
+
+    <div class="sdg-box">
+      <h3 class="sub">Projects by Sustainable Development Goal</h3>
+      <p class="meta">Select a goal to see the related projects.</p>
+      <div class="sdg-grid" id="sdgGrid"></div>
+      <div id="sdgResult"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CERTIFICATES ===== -->
+<section class="page" id="certificates">
+  <div class="wrap">
+    <h2 class="title">Certificates</h2>
+    <div class="cert-grid" id="certGrid"></div>
+
+    <div class="two">
+      <div>
+        <h3 class="sub">Conferences &amp; seminars</h3>
+        <ul class="list">
+          <li><b>Kenya Space Expo &amp; Conference</b> · Nairobi, 2024</li>
+          <li><b>Speaker</b>, YouthMappers Extended Summit · Uganda, 2023</li>
+          <li><b>Wetlands &amp; Vulnerability Analysis Training</b> · Makerere University, 2023</li>
+          <li><b>RCMRD International Conference</b> · Nairobi, 2023 and 2022</li>
+          <li><b>Kenya Space Expo &amp; Conference</b> · Nairobi, 2022</li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="sub">Volunteering</h3>
+        <ul class="list">
+          <li><b>In-Country Team Member</b>, FIG Young Surveyors (VCSP) · Aug 2023 – present</li>
+          <li><b>Humanitarian Mapper</b>, Kenya Red Cross (OSM mapathons) · Jan – Aug 2023</li>
+          <li><b>Treasurer</b>, Geospatial Sciences Students Association, TU-K</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CONTACT ===== -->
+<section class="page" id="contact">
+  <div class="wrap">
+    <h2 class="title">Contact</h2>
+    <p class="lead" style="max-width:640px">Open to collaboration, internships and roles in Earth observation and humanitarian GIS.</p>
+    <div class="contact">
+      <a href="mailto:mosesmwania001@gmail.com"><span>Email</span><b>mosesmwania001@gmail.com</b></a>
+      <a href="https://www.linkedin.com/in/moses-mwania-b473441b2" target="_blank" rel="noopener"><span>LinkedIn</span><b>moses-mwania</b></a>
+      <a href="https://x.com/Moses__Mwania" target="_blank" rel="noopener"><span>X</span><b>@Moses__Mwania</b></a>
+      <a href="https://github.com/Moses-Mwania" target="_blank" rel="noopener"><span>GitHub</span><b>Moses-Mwania</b></a>
+      <a href="files/Moses_Mwania_CV.pdf" target="_blank" rel="noopener"><span>CV</span><b>Download PDF</b></a>
+      <div><span>Location</span><b>Salzburg, Austria</b></div>
+    </div>
+  </div>
+</section>
+
 </main>
 
 <footer>
   <div class="wrap">
-    © <span id="yr"></span> Moses Mwania · Salzburg, Austria
-    <p class="eu">Erasmus Mundus Joint Master "Copernicus Master in Digital Earth", co-funded by the European Union. Views expressed are my own. <a href="https://www.master-cde.eu" target="_blank" rel="noopener">master-cde.eu</a></p>
+    <div class="logos">
+      <a href="https://erasmus-plus.ec.europa.eu/opportunities/individuals/students/erasmus-mundus-joint-masters" target="_blank" rel="noopener" title="Erasmus Mundus Joint Masters"><img src="assets/img/logos/eu-cofunded.png" alt="Co-funded by the European Union"></a>
+      <a href="https://master-cde.eu/" target="_blank" rel="noopener" title="Copernicus Master in Digital Earth"><img src="assets/img/logos/cde.png" alt="Copernicus Master in Digital Earth"></a>
+      <a href="https://www.plus.ac.at/geoinformatik/" target="_blank" rel="noopener" title="Paris Lodron University Salzburg, Department of Geoinformatics"><img src="assets/img/logos/plus-salzburg.png" alt="Universität Salzburg"></a>
+      <a href="https://www.geoinformatics.upol.cz/erasmus-mundus-joint-master-degree/" target="_blank" rel="noopener" title="Palacký University Olomouc, Department of Geoinformatics"><img src="assets/img/logos/upol.png" alt="Palacký University Olomouc"></a>
+    </div>
+    <p class="fine">Erasmus Mundus Joint Master "Copernicus Master in Digital Earth", co-funded by the European Union. Views expressed are my own. © <span id="yr"></span> Moses Mwania</p>
   </div>
 </footer>
 
-<button class="toTop" aria-label="Back to top">↑</button>
-<div class="modal" id="modal" role="dialog" aria-modal="true"><div class="modal-box" id="modalContent"></div></div>
+<div class="modal" id="modal" role="dialog" aria-modal="true"><div class="modal-box" id="modalBox"></div></div>
 
 <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.js"></script>
-<script src="assets/js/projects.js"></script>
+<script src="assets/js/data.js"></script>
 <script src="assets/js/main.js"></script>
 </body>
 </html>
