@@ -63,6 +63,7 @@
   /* ---------- cards ---------- */
   const sdgIcons = list => list.map(n => `<img src="${IMG}sdg/sdg${n}.png" alt="SDG ${n}" title="SDG ${n}: ${SDG[n][1]}">`).join("");
   const thumb = p => {
+    if (p.cover) return `<img class="logoart" src="${IMG + p.cover}" alt="CDL GEOHUM">`;
     if (p.art && ART[p.art]) return ART[p.art];
     if (p.compare) return `<img src="${IMG + p.compare[1]}" alt="" loading="lazy">`;
     if (p.images && p.images.length) return `<img src="${IMG + p.images[0][0]}" alt="" loading="lazy">`;
@@ -114,7 +115,7 @@
   document.addEventListener("keydown", e => { if (e.key === "Escape") close(); if (e.key === "Enter" && e.target.classList?.contains("card")) openProject(e.target.dataset.id); });
   modal.addEventListener("click", e => { if (e.target === modal) close(); });
   function close() { modal.classList.remove("open"); document.body.style.overflow = ""; box.innerHTML = ""; }
-  function show(html) { box.innerHTML = html; modal.classList.add("open"); document.body.style.overflow = "hidden"; $(".close", box).addEventListener("click", close); }
+  function show(html, cls) { box.className = "modal-box" + (cls ? " " + cls : ""); box.innerHTML = html; modal.classList.add("open"); document.body.style.overflow = "hidden"; $(".close", box).addEventListener("click", close); }
 
   function openProject(id) {
     const p = ALL.find(x => x.id === id); if (!p) return;
@@ -141,5 +142,5 @@
   /* ---------- certificates ---------- */
   $("#certGrid").innerHTML = window.CERTS.map(([f, name, by, id]) => `<div class="cert" data-f="${f}" data-id="${id}" data-name="${name}"><img src="${IMG}certs/${f}.jpg" alt="${name}" loading="lazy"><div><b>${name}</b><span>${by}</span></div></div>`).join("");
   $$(".cert").forEach(c => c.addEventListener("click", () => show(`<div class="m-head"><h3>${c.dataset.name}</h3><button class="close" aria-label="Close">×</button></div>
-    <div class="m-body"><div class="gal"><img src="${IMG}certs/${c.dataset.f}.jpg" alt=""></div>${c.dataset.id ? `<a class="btn" href="https://drive.google.com/file/d/${c.dataset.id}/view" target="_blank" rel="noopener">View original ↗</a>` : ""}</div>`)));
+    <div class="m-body"><div class="gal"><img src="${IMG}certs/${c.dataset.f}.jpg" alt=""></div>${c.dataset.id ? `<a class="btn" href="https://drive.google.com/file/d/${c.dataset.id}/view" target="_blank" rel="noopener">View original ↗</a>` : ""}</div>`, "certbox")));
 })();

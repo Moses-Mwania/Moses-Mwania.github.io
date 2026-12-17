@@ -154,7 +154,7 @@ window.CDE = [
     method: "ERA5-Land processed in Google Earth Engine; maps and dashboard in ArcGIS.",
     result: "Every part of Syria warmed. Average of the 14 governorates: 17.3 °C (1981) to 19.3 °C (2025). The north-east (Al-Hasakah) warmed most, up to about +1.7 °C.",
     tools: ["Google Earth Engine", "ERA5-Land", "ArcGIS Pro", "ArcGIS Online"],
-    art: "climate",
+    cover: "logos/geohum.png",
     images: [["syria-warming.jpg", "Warming 2011–2025 vs 1981–2010"], ["syria-governorates-1981-2025.jpg", "Mean annual temperature by governorate: 1981 vs 2025"], ["syria-mean-1981-2010.jpg", "Mean annual temperature 1981–2010"], ["syria-mean-2011-2025.jpg", "Mean annual temperature 2011–2025"]]
   },
   {
@@ -207,7 +207,7 @@ window.CDE = [
     method: "Three map products (impact, health risk, assistance) and a data check with MapAction's CUSTARD framework.",
     result: "Clear data gaps identified (water contamination, disease cases) for field collection with KoboToolbox or Survey123.",
     tools: ["MapAction CUSTARD", "OSM", "WorldPop"],
-    art: "infoneeds", images: []
+    cover: "logos/geohum.png", images: []
   }
 ];
 
@@ -279,13 +279,13 @@ window.CERTS = [
 
 /* ---------- CORE SKILLS (logos in assets/img/icons) ---------- */
 window.SKILLS = [
-  ["arcgis2026.png", "ArcGIS Pro · Online · Enterprise · Dashboards"],
+  ["arcgispro.png", "ArcGIS Pro · Online · Enterprise · Dashboards"],
   ["qgis.png", "QGIS"],
   ["python.png", "Python · ArcPy"],
   ["r.png", "R"],
   ["postgresql.png", "PostgreSQL"],
   ["postgis.svg", "PostGIS"],
-  ["gee.png", "Google Earth Engine"],
+  ["gee.svg", "Google Earth Engine"],
   ["esa.png", "ESA SNAP"],
   ["copernicus.png", "Copernicus · Sentinel"]
 ];
