@@ -289,6 +289,6 @@ footer{background:#fff;border-top:1px solid var(--line);padding:22px 0 18px}
 /* v4.1: photo always beside the text, lighter background */
 .hero{grid-template-columns:minmax(0,1fr) auto !important;gap:clamp(18px,4vw,48px) !important;min-height:auto;padding-top:10px;padding-bottom:10px}
 .hero-photo{width:clamp(130px,26vw,330px) !important;max-width:none !important;justify-self:end !important}
-.hero-wrap::after{opacity:.09 !important}
+.hero-wrap::after{opacity:.17 !important}
 @media (max-width:700px){.hero h1{font-size:clamp(30px,7vw,40px)}.tagline{font-size:17px}.hero .btn{padding:9px 14px;font-size:15px}}
 @media (max-width:480px){.hero{grid-template-columns:1fr !important}.hero-photo{justify-self:start !important;width:150px !important;order:-1}}
