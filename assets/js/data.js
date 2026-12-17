@@ -27,13 +27,13 @@ window.EDU = [
     title: "Copernicus Master in Digital Earth: Geoinformatics and Earth Observation",
     org: "Paris Lodron University Salzburg", place: "Salzburg, Austria",
     logo: "plus-salzburg.png", url: "https://www.plus.ac.at/geoinformatik/",
-    courses: ["Spatial Thinking and Modelling", "Design of Geospatial Data Models and Services", "GeoHumanitarian Action", "Software Development", "Advanced Remote Sensing", "Digital Earth: Big Earth Data Concepts", "Object-Based Image Analysis", "Analysis and Modelling (Remote Sensing)"]
+    courses: ["Spatial Thinking and Modelling", "Systems Thinking in Spatial Representations", "GeoHumanitarian Action", "Software Development", "Advanced Remote Sensing", "Digital Earth: Big Earth Data Concepts", "Object-Based Image Analysis", "Analysis and Modelling (Remote Sensing)", "Theory and Concepts of GIScience", "Open GIS Standards"]
   },
   {
     when: "Oct 2020 – Nov 2024",
     title: "Bachelor of Technology in Geoinformation Technology",
     org: "The Technical University of Kenya", place: "Nairobi, Kenya",
-    logo: "tuk.png", url: "https://tukenya.ac.ke/",
+    logo: "tuk-emblem.png", url: "https://tukenya.ac.ke/",
     courses: ["Web Mapping", "Geographic Information Systems A & B", "Geospatial Statistics", "Programming for GIS Applications", "Remote Sensing and Photogrammetry", "Computer Graphics"]
   }
 ];
@@ -41,48 +41,75 @@ window.EDU = [
 /* ---------- EXPERIENCE (from CV, shortened) ---------- */
 window.EXP = [
   {
-    when: "Mar 2026 – Jul 2026", title: "GIS Consultant", org: "Esri Eastern Africa", place: "Addis Ababa, Ethiopia",
-    logo: "esri.svg", url: "https://www.esriea.com/",
-    pts: ["Managed enterprise GIS databases for Ethiopian Electric Power (ArcGIS Pro, ArcGIS Enterprise, SQL Server).",
-          "Built geodatabases, GIS services, dashboards and web apps for infrastructure monitoring.",
-          "Set up multi-user editing and GIS governance; trained EEP staff."]
+    when: "Mar 2026 – Jul 2026", title: "Geographic Information Systems Consultant", org: "Esri Eastern Africa", place: "Addis Ababa, Ethiopia",
+    logo: "esriea.png", url: "https://www.esriea.com/",
+    pts: ["Managed Enterprise GIS databases for power infrastructure using ArcGIS Pro, ArcGIS Enterprise, and SQL Server.",
+          "Developed geodatabases, GIS services, dashboards, and web applications for infrastructure monitoring and decision support.",
+          "Integrated and validated field, remote sensing, and spatial data while implementing multi-user editing and GIS governance workflows.",
+          "Provided GIS training, documentation, and technical support to Ethiopian Electric Power staff."]
   },
   {
-    when: "Jan 2026 – Feb 2026", title: "GIS Analyst", org: "Nova Technologies", place: "Mogadishu, Somalia",
+    when: "Jan 2026 – Feb 2026", title: "Geographic Information Systems Analyst", org: "Nova Technologies", place: "Mogadishu, Somalia",
     logo: "nova.png", url: "https://nova-website-d3t.pages.dev/",
-    pts: ["Managed PostgreSQL/PostGIS and SQL Server spatial databases.",
-          "Spatial, terrain, network and suitability analysis; LULC change detection.",
-          "Automated workflows with Python, R and ModelBuilder."]
+    pts: ["Acquired, processed, digitized, and georeferenced geospatial data and imagery using GIS and remote sensing workflows.",
+          "Developed and managed PostgreSQL/PostGIS and SQL Server spatial databases.",
+          "Performed spatial analysis, terrain modelling, network analysis, spatial statistics, and suitability modelling.",
+          "Conducted LULC analysis and change detection using remote sensing data.",
+          "Produced thematic maps, dashboards, cartographic outputs, and 3D visualizations.",
+          "Developed Python, R, and ModelBuilder workflows for GIS process automation.",
+          "Performed spatial data QA/QC, ensuring accuracy, integrity, standardization, and metadata compliance.",
+          "Processed GPS/GNSS, UAV/drone, and remote sensing imagery for mapping and analysis.",
+          "Provided GIS technical support, troubleshooting, and user assistance."]
   },
   {
-    when: "Jun 2025 – Oct 2025", title: "GIS Consultant", org: "Highland Surveyors", place: "Nairobi, Kenya",
-    mono: "HS",
-    pts: ["Processed UAV imagery in Pix4D into orthomosaics, DSMs and DTMs.",
-          "Topographic and cadastral mapping; mutation plans in AutoCAD Civil 3D."]
+    when: "June 2025 – Oct 2025", title: "Geographic Information Systems Consultant", org: "Highland Surveyors", place: "Nairobi, Kenya",
+    mono: "H",
+    pts: ["Processed UAV/drone imagery using Pix4D for photogrammetric mapping.",
+          "Generated orthomosaics, DSMs, and DTMs from aerial imagery.",
+          "Developed and managed ArcGIS Pro geodatabases for spatial data management and analysis.",
+          "Performed feature extraction and digitization of buildings, roads, parcels, and cadastral features.",
+          "Conducted topographic and cadastral mapping using high-resolution UAV data.",
+          "Applied GCPs and georeferencing to improve positional accuracy.",
+          "Integrated UAV-derived products with existing GIS datasets for land-use planning.",
+          "Prepared land mutation plans and survey drawings using AutoCAD Civil 3D.",
+          "Produced topographic maps, spatial datasets, and technical survey deliverables."]
   },
   {
-    when: "Jan 2025 – Apr 2025", title: "GIS Consultant", org: "Esri Eastern Africa", place: "Addis Ababa, Ethiopia",
-    logo: "esri.svg", url: "https://www.esriea.com/",
-    pts: ["Supported ArcGIS Enterprise deployment (Server, Portal, Data Store, Web Adaptor).",
-          "Developed Python and geoprocessing workflows for GIS automation."]
+    when: "Jan 2025 – Apr 2025", title: "Geographic Information Systems Consultant", org: "Esri Eastern Africa", place: "Addis Ababa, Ethiopia",
+    logo: "esriea.png", url: "https://www.esriea.com/",
+    pts: ["Supported ArcGIS Enterprise deployment and configuration (Server, Portal, Data Store, Web Adaptor).",
+          "Managed enterprise GIS services, geodatabases, web maps, applications, and workflows.",
+          "Developed Python and geoprocessing workflows for GIS automation.",
+          "Conducted GIS research, QA/QC, testing, troubleshooting, and technical documentation.",
+          "Produced maps, technical reports, and geospatial deliverables."]
   },
   {
-    when: "Oct 2024 – Mar 2025", title: "GIS Intern", org: "United Nations Secretariat", place: "New York, United States",
-    mono: "UN",
-    pts: ["Fact packs, reference, crisis and situational awareness maps for the UN Operations and Crisis Centre (UNOCC).",
-          "Integrated Sentinel-2, Landsat and MODIS for conflict, damage, flood and drought analysis.",
-          "Dashboards, GeoApps and feature services supporting peacekeeping and crisis response."]
+    when: "Oct 2024 – Mar 2025", title: "Geographic Information Systems Intern", org: "United Nations Secretariat", place: "New York, United States",
+    logo: "un.png", url: "https://www.un.org/",
+    pts: ["Produced fact packs, reference maps, political and crime awareness maps, crisis maps, and situational awareness products for UN operations and crisis response.",
+          "Developed GIS dashboards, GeoApps, and operational maps using ArcGIS Pro, ArcGIS Online, and QGIS.",
+          "Integrated Sentinel-2, Landsat, and MODIS for conflict, damage, flood/drought, and climate risk analysis.",
+          "Developed geodatabases and spatial workflows for conflict incidents, displacement, refugees, health facilities, and critical infrastructure.",
+          "Automated geospatial processing using Python, ArcPy, Pandas, and ModelBuilder.",
+          "Published feature services, web maps, and interactive applications supporting the UN Operations and Crisis Centre (UNOCC) and peacekeeping operations.",
+          "Supported political, security, and crisis monitoring through geospatial analysis and rapid mapping for operational decision-making."]
   },
   {
     when: "Jul 2024 – Aug 2024", title: "GIS Data Operator Trainee Intern", org: "Digireg Kenya", place: "Nairobi, Kenya",
-    mono: "DK",
-    pts: ["Updated Kenyan county geodatabases; thematic maps for urban planning, transport and land use."]
+    logo: "digireg.png",
+    pts: ["Updated and managed Kenyan County geodatabases using ArcGIS and Google Earth imagery.",
+          "Performed spatial analysis for urban planning, transport, land use, and infrastructure projects.",
+          "Produced thematic maps and geospatial analyses for planning and decision-making.",
+          "Maintained geodatabase quality, consistency, and accessibility."]
   },
   {
-    when: "Oct 2023 – Dec 2023", title: "GIS Intern", org: "Esri Eastern Africa", place: "Nairobi, Kenya",
-    logo: "esri.svg", url: "https://www.esriea.com/",
-    pts: ["Led mine stockpile reporting with imagery, 3D mapping and volumetric analysis.",
-          "Built Dashboards, Experience Builder apps and StoryMaps; GIS–BIM integration (GeoBIM)."]
+    when: "Oct 2023 – Dec 2023", title: "Geographic Information Systems Intern", org: "Esri Eastern Africa", place: "Nairobi, Kenya",
+    logo: "esriea.png", url: "https://www.esriea.com/",
+    pts: ["Led mine stockpile reporting using GIS, imagery, 3D mapping, and volumetric analysis.",
+          "Developed spatial models, 3D visualizations, and site suitability analyses for mining operations.",
+          "Built ArcGIS Dashboards, Experience Builder apps, and StoryMaps for decision support.",
+          "Integrated BIM and GIS using GeoBIM for mining infrastructure visualization.",
+          "Applied ArcGIS Pro, Online, Business Analyst, and Survey123 across multiple sectors."]
   }
 ];
 
@@ -125,9 +152,10 @@ window.CDE = [
     short: "Team hackathon. My part: temperature change across Syria's 14 governorates.",
     aim: "Show how temperature in Syria has changed.",
     method: "ERA5-Land processed in Google Earth Engine; maps and dashboard in ArcGIS.",
-    result: "All governorates warmed, by about +1.1 °C on average (2011–2025 vs 1981–2010). The north-east warmed most.",
+    result: "Every part of Syria warmed. Average of the 14 governorates: 17.3 °C (1981) to 19.3 °C (2025). The north-east (Al-Hasakah) warmed most, up to about +1.7 °C.",
     tools: ["Google Earth Engine", "ERA5-Land", "ArcGIS Pro", "ArcGIS Online"],
-    images: [], interactive: true
+    art: "climate",
+    images: [["syria-warming.jpg", "Warming 2011–2025 vs 1981–2010"], ["syria-governorates-1981-2025.jpg", "Mean annual temperature by governorate: 1981 vs 2025"], ["syria-mean-1981-2010.jpg", "Mean annual temperature 1981–2010"], ["syria-mean-2011-2025.jpg", "Mean annual temperature 2011–2025"]]
   },
   {
     id: "brazil", sem: 1, course: "GeoHumanitarian Action", sdg: [11, 13],
@@ -179,7 +207,7 @@ window.CDE = [
     method: "Three map products (impact, health risk, assistance) and a data check with MapAction's CUSTARD framework.",
     result: "Clear data gaps identified (water contamination, disease cases) for field collection with KoboToolbox or Survey123.",
     tools: ["MapAction CUSTARD", "OSM", "WorldPop"],
-    images: []
+    art: "infoneeds", images: []
   }
 ];
 
@@ -216,7 +244,7 @@ window.PRO = [
     short: "Geodatabases, services and dashboards for national power infrastructure.",
     result: "Multi-user enterprise GIS with governance workflows; staff trained.",
     tools: ["ArcGIS Enterprise", "ArcGIS Pro", "SQL Server"],
-    images: [], art: "logos/esri.svg"
+    images: [], art: "logos/esriea.png"
   },
   {
     id: "stockpile", org: "Esri Eastern Africa", sdg: [9, 12],
@@ -224,13 +252,14 @@ window.PRO = [
     short: "Measured stockpiles from drone imagery and LiDAR DEMs.",
     result: "Dashboards for near-real-time stockpile inventory reporting.",
     tools: ["Drone2Map", "ArcGIS Pro", "Dashboards"],
-    images: [], art: "logos/esri.svg",
+    images: [], art: "logos/esriea.png",
     link: ["Watch presentation", "https://www.youtube.com/live/zRPBhpfC5aU"]
   }
 ];
 
 /* ---------- CERTIFICATES (images in assets/img/certs, links to Google Drive) ---------- */
 window.CERTS = [
+  ["un_internship", "United Nations Internship Programme (UNOCC, DPPA)", "United Nations, New York", ""],
   ["gis_climate", "GIS for Climate Action", "Esri", "1_kJDyS1oLRahwQjSUnih1w4jNgvsVRDf"],
   ["imagery", "Imagery in Action", "Esri", "14mApA0vvZw5bHIY-KPFebiMnU2E-A-hM"],
   ["sds", "Spatial Data Science", "Esri", "14tG54zfC7MVwo88LhS3TqcrO8IJRmT4K"],
@@ -246,4 +275,17 @@ window.CERTS = [
   ["ym_summit", "Speaker, YouthMappers Extended Summit", "YouthMappers", "14UAie9zD0Vn1iRFA8FgJKlfbB7GXwxck"],
   ["wetlands", "Wetlands Vulnerability Analysis Training", "Makerere University / RCMRD", "1xWH0Ccijq7nDj0vjqaAVyflOtg_RM8FL"],
   ["esri_letter", "Internship Recommendation Letter", "Esri Eastern Africa", "10meVoLuPLRrAOrV9agk5xGB9aFghoc7N"]
+];
+
+/* ---------- CORE SKILLS (logos in assets/img/icons) ---------- */
+window.SKILLS = [
+  ["arcgis2026.png", "ArcGIS Pro · Online · Enterprise · Dashboards"],
+  ["qgis.png", "QGIS"],
+  ["python.png", "Python · ArcPy"],
+  ["r.png", "R"],
+  ["postgresql.png", "PostgreSQL"],
+  ["postgis.svg", "PostGIS"],
+  ["gee.png", "Google Earth Engine"],
+  ["esa.png", "ESA SNAP"],
+  ["copernicus.png", "Copernicus · Sentinel"]
 ];
